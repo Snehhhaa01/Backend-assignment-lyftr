@@ -1,0 +1,1 @@
+The goal of the assignment is to demonstrate basic backend development concepts such as API creation, logging, and clean project structure using Python and FastAPI.

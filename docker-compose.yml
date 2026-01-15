@@ -1,0 +1,21 @@
+
+## Design Decisions
+
+- No database is used to keep the assignment simple and focused.
+- In-memory storage is used to simulate data persistence.
+- Logging is added to track API usage.
+- `config.py` and `models.py` are kept as placeholders to show
+how the application can scale in a real-world project.
+
+## ▶️ How to Run the Application
+
+1. Install dependencies:
+pip install fastapi uvicorn
+
+2. start the server 
+python -m uvicorn app.main:app --reload
+ 
+3. open in browser
+- health check http://127.0.0.1:8000/health/live
+- health check history http://127.0.0.1:8000/health/history
+
